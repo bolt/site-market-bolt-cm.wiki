@@ -1,5 +1,3 @@
-# API Endpoint Requirements for Bolt Themes
-
 ## URL
 `https://extensions.bolt.cm/search.json`
 
